@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Sirittorn - Arcade Profile</title>
+    <!-- ฟอนต์แนว 8-bit -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a0023, #0f002a);
+            color: #00ffea;
+            font-family: 'Press Start 2P', cursive;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .arcade-container {
+            max-width: 700px;
+            margin: 60px auto;
+            background: radial-gradient(circle, #2a003f 0%, #000000 100%);
+            border: 4px solid #ff00cc;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px #ff00cc, 0 0 60px #00ffe1;
+            text-align: center;
+            animation: pulseGlow 3s infinite;
+        }
+
+        @keyframes pulseGlow {
+            0% {
+                box-shadow: 0 0 30px #ff00cc, 0 0 60px #00ffe1;
+            }
+            50% {
+                box-shadow: 0 0 40px #00ffe1, 0 0 80px #ff00cc;
+            }
+            100% {
+                box-shadow: 0 0 30px #ff00cc, 0 0 60px #00ffe1;
+            }
+        }
+
+        .arcade-container img {
+            border: 4px solid #00ffea;
+            border-radius: 12px;
+            width: 220px;
+            height: 300px;
+            object-fit: cover;
+            margin-bottom: 30px;
+            box-shadow: 0 0 15px #00ffea;
+        }
+
+        h1 {
+            font-size: 20px;
+            color: #ffffff;
+            text-shadow: 2px 2px #ff00cc;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 12px;
+            margin: 10px 0;
+            color: #ffffff;
+            text-shadow: 1px 1px #00ffea;
+        }
+
+        .label {
+            color: #ff00cc;
+        }
+
+        /* เอฟเฟกต์ glitch เวลาเอาเมาส์วางบนรูป */
+        .arcade-container img:hover {
+            animation: glitch 0.5s infinite;
+        }
+
+        @keyframes glitch {
+            0% {
+                transform: translate(0);
+                filter: hue-rotate(0deg);
+            }
+            25% {
+                transform: translate(2px, -2px);
+                filter: hue-rotate(30deg);
+            }
+            50% {
+                transform: translate(-2px, 2px);
+                filter: hue-rotate(60deg);
+            }
+            75% {
+                transform: translate(2px, 2px);
+                filter: hue-rotate(90deg);
+            }
+            100% {
+                transform: translate(0);
+                filter: hue-rotate(0deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="arcade-container">
+        <img src="sirithorn.JPG" alt="Sirittorn Wannapho">
+        <h1>Sirittorn Wannapho</h1>
+        <p><span class="label">E-mail:</span> siritornony@gmail.com</p>
+        <p><span class="label">Department:</span> Computer Engineering</p>
+        <p><span class="label">Faculty:</span> Engineering and Industrial Technology</p>
+    </div>
+</body>
+</html>
